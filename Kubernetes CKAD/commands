@@ -1,0 +1,4 @@
+kubectl run nginx-pod --image=nginx --restart=Never #create a pod
+kubectl describe pod xxxx #get info about a pod
+kubectl delete pod xxxx #delete pods
+kubectl edit pod xxxx #edit pods yamls
